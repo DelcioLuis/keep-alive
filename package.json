@@ -1,0 +1,11 @@
+{
+  "name": "keep-alive-cron",
+  "version": "1.0.0",
+  "description": "Script para fazer ping no backend principal e evitar que adormeça no Render Free.",
+  "main": "ping.js",
+  "scripts": {
+    "start": "node ping.js"
+  },
+  "author": "Delcio",
+  "license": "ISC"
+}

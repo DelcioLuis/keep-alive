@@ -1,0 +1,13 @@
+services:
+  - type: cron
+    name: keep-alive-cron
+    runtime: node
+    plan: free
+    # Roda a cada 14 minutos (o Free Tier dorme as apps após 15 min de inatividade)
+    schedule: "*/14 * * * *"
+    startCommand: "npm start"
+    envVars:
+      - key: BACKEND_URL
+        # Exemplo: https://meu-sms-backend.onrender.com/health
+        # Deves configurar manualmente no dashboard do Render se quiseres.
+        sync: false 
